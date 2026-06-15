@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>墾丁三天兩夜家族旅遊</title>
+    <style>
+        :root {
+            --primary-color: #00796b;
+            --secondary-color: #e0f2f1;
+            --btn-color: #4285F4;
+            --text-color: #333;
+            --bg-color: #f5f7fa;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+        }
+        .header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        .day-title {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 10px 15px;
+            border-left: 5px solid var(--primary-color);
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 25px 0 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #eaeaea;
+        }
+        .time {
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .location {
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .desc {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+        }
+        .nav-btn {
+            display: block;
+            background-color: var(--btn-color);
+            color: white;
+            text-align: center;
+            padding: 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            transition: background-color 0.2s;
+            box-shadow: 0 2px 4px rgba(66, 133, 244, 0.3);
+        }
+        .nav-btn:active {
+            background-color: #3367d6;
+        }
+        .nav-btn span {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        🚗 墾丁三天兩夜旅遊行程
+    </div>
+
+    <div class="container">
+        <div class="day-title">8月27日 (星期四)</div>
+
+        <div class="card">
+            <div class="time">🕒 09:00 - 10:30</div>
+            <div class="location">出發前往屏東枋山</div>
+            <div class="desc">啟程前往屏東，展開墾丁/恆春一帶的度假行程。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=屏東縣枋山鄉" class="nav-btn" target="_blank">
+                <span>🚘 導航至 枋山鄉</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 11:00 - 13:30</div>
+            <div class="location">Coconut Coast 椰海·漫漫</div>
+            <div class="desc">位於枋山海線上的特色海景餐廳，適合一邊看海一邊享用午餐與飲品。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Coconut+Coast+椰海·漫漫+屏東縣枋山鄉南和路8號" class="nav-btn" target="_blank">
+                <span>🚘 導航至 椰海·漫漫</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 14:00 - 15:00</div>
+            <div class="location">MIU•MIU ｜恆春日式刨冰</div>
+            <div class="desc">恆春當地的熱門日式刨冰店，店內環境舒適且為寵物友善空間。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=MIU+MIU+恆春日式刨冰+屏東縣恆春鎮網紗里恒公路1048巷5號" class="nav-btn" target="_blank">
+                <span>🚘 導航至 MIU•MIU</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 15:45 - 17:00</div>
+            <div class="location">入住 日造．DAYMAKER 民宿</div>
+            <div class="desc">抵達本次下榻的恆春包棟質感民宿，辦理入住並稍作休息。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=日造DAYMAKER民宿+屏東縣恆春鎮網紗里恆北路77號" class="nav-btn" target="_blank">
+                <span>🚘 導航至 民宿</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 17:30 - 19:00</div>
+            <div class="location">南灣遊憩區</div>
+            <div class="desc">墾丁最熱門的沙灘之一，傍晚時分適合漫步沙灘，欣賞絕美的海邊夕陽。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=南灣遊憩區+屏東縣恆春鎮南灣路" class="nav-btn" target="_blank">
+                <span>🚘 導航至 南灣</span>
+            </a>
+        </div>
+
+        <div class="day-title">8月28日 (星期五)</div>
+
+        <div class="card">
+            <div class="time">🕒 10:00 - 12:30</div>
+            <div class="location">金享主題樂園</div>
+            <div class="desc">墾丁的大型室內運動與親子娛樂樂園，設有彈跳床等多種遊樂設施，適合大人小孩一起同樂。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=金享主題樂園+屏東縣恆春鎮山腳里恆公路903號" class="nav-btn" target="_blank">
+                <span>🚘 導航至 金享樂園</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 12:30 - 13:30</div>
+            <div class="location">有光食堂 (La Luz)</div>
+            <div class="desc">位於恆春的質感食堂，提供家常美味（可視情況決定是否用餐）。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=有光食堂+屏東縣恆春鎮大光里砂尾路16-70號" class="nav-btn" target="_blank">
+                <span>🚘 導航至 有光食堂</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 13:30 - 17:30</div>
+            <div class="location">國立海洋生物博物館</div>
+            <div class="desc">台灣最具代表性的水族館，館內有三大主題展館與壯觀的海底隧道，安排半天時間進行深度探索。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=國立海洋生物博物館+屏東縣車城鄉後灣路2號" class="nav-btn" target="_blank">
+                <span>🚘 導航至 海生館</span>
+            </a>
+        </div>
+
+        <div class="day-title">8月29日 (星期六)</div>
+
+        <div class="card">
+            <div class="time">🕒 11:00 - 11:30</div>
+            <div class="location">退房 日造DAYMAKER 民宿</div>
+            <div class="desc">辦理退房手續，準備離開恆春。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=日造DAYMAKER民宿+屏東縣恆春鎮網紗里恆北路77號" class="nav-btn" style="background-color: #9e9e9e;" target="_blank">
+                <span>🏠 返回 民宿 (若需導航)</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 12:05 - 13:15</div>
+            <div class="location">看海美術館</div>
+            <div class="desc">位於車城海口港的特色美術館，經常舉辦獨特的大型藝術展覽，屋頂全景步道可遠眺海景。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=看海美術館+屏東縣車城鄉海口路1-1號" class="nav-btn" target="_blank">
+                <span>🚘 導航至 美術館</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 13:30 - 14:45</div>
+            <div class="location">陶記甕缸雞</div>
+            <div class="desc">當地知名的手撕甕缸雞餐廳，皮脆肉嫩，是回程途中的美味午餐選擇。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=陶記甕缸雞+屏東縣車城鄉" class="nav-btn" target="_blank">
+                <span>🚘 導航至 陶記甕缸雞</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 16:00 - 17:30</div>
+            <div class="location">高雄星光水岸親水公園</div>
+            <div class="desc">位於高雄港邊的親水公園，設有大型噴水池與親水設施，適合午後散步、賞海景。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=星光水岸親水公園+高雄市前鎮區成功二路" class="nav-btn" target="_blank">
+                <span>🚘 導航至 親水公園</span>
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 18:00 - 19:00</div>
+            <div class="location">晚餐時間</div>
+            <div class="desc">地點待定。</div>
+        </div>
+
+        <div class="card">
+            <div class="time">🕒 19:00 - 21:00</div>
+            <div class="location">回台南慶東街66</div>
+            <div class="desc">從高雄啟程返回，結束三天兩夜的充實旅程。</div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=台南市慶東街66號" class="nav-btn" target="_blank">
+                <span>🚘 導航回 台南慶東街66</span>
+            </a>
+        </div>
+
+    </div>
+</body>
+</html>
